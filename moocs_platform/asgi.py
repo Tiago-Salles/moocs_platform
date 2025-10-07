@@ -1,0 +1,11 @@
+"""
+ASGI config for moocs_platform project.
+"""
+
+import os
+
+from django.core.asgi import get_asgi_application
+
+os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'moocs_platform.settings')
+
+application = get_asgi_application()
